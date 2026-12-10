@@ -7,7 +7,7 @@ on:
 
 jobs:
   check:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: openclaw
